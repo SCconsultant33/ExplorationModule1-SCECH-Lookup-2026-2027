@@ -73,6 +73,7 @@
     .button[disabled], .button[aria-disabled="true"] { cursor: default; opacity: .72; }
     .form-row .button { flex: 0 0 auto; }
     .input-help { display: flex; flex-wrap: wrap; gap: .15rem .6rem; margin-block-start: .6rem; }
+    .external-arrow { margin-inline-start: .3em; font: .9em "DejaVu Sans", "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols", sans-serif; }
     .registration-jump { display: none; }
     .feedback:empty { margin-block: 0; }
     .feedback { margin-block: .8rem; font-weight: 700; }
@@ -168,7 +169,7 @@
           </div>
           <div class="input-help muted">
             <span id="pic-format">Enter digits only.</span>
-            <a href="<?= program.picHelpUrl ?>" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Find your PIC in MOECS</a>
+            <a href="<?= program.picHelpUrl ?>" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Find your PIC in MOECS<span class="external-arrow" aria-hidden="true">↗</span></a>
             <a class="registration-jump" href="#registration" target="_self">Registration details</a>
           </div>
         </form>
@@ -211,7 +212,7 @@
             <li>Have your name, email, phone, address, PIC, district, and school ready.</li>
             <li>In Step 3 of registration, <strong>check all the SCECH type boxes</strong>. Oakland Schools will use your module completions to determine your actual credits.</li>
           </ol>
-          <a class="button registration-action" href="<?= program.registrationUrl ?>" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Register for SCECH processing</a>
+          <a class="button registration-action" href="<?= program.registrationUrl ?>" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note"><span>Register for SCECH processing<span class="external-arrow" aria-hidden="true">↗</span></span></a>
         </div>
 
         <div class="registration-info">
