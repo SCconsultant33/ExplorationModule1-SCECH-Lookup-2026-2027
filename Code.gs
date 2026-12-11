@@ -1,7 +1,8 @@
 const PROGRAM = Object.freeze({
   attendanceRange: "'Master'!A:Y",
   moduleCount: 15,
-  title: 'School Counselor Update Exploration Modules, Semester 1 2026–2027',
+  title: 'School Counselor Update Exploration Modules',
+  term: 'Semester 1 2026-2027 SCECH Program',
   timeZone: 'America/New_York',
   registrationDeadline: '2026-12-18',
   registrationClosesAt: '2026-12-19T00:00:00-05:00',

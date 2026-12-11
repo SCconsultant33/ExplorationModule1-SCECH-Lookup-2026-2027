@@ -150,15 +150,15 @@
     <div class="hero">
       <div class="wrap">
         <h1>SCECH Lookup Tool</h1>
-        <h2 class="program"><?= program.title ?></h2>
-        <p class="program-description">Each completed module earns 0.5 SCECH in its listed category.</p>
+        <h2 class="program"><?= program.title ?><br><?= program.term ?></h2>
+        <p class="program-description">This Oakland Schools SCECH program runs from September through December and includes modules at the bottom of each weekly school counselor update distributed from September 8th through December 14th.</p>
       </div>
     </div>
 
     <div class="wrap layout">
       <section class="panel lookup" aria-labelledby="lookup-heading">
         <h2 id="lookup-heading">Look up your eligible SCECHs</h2>
-        <p class="description">Enter your PIC to see your eligible SCECHs and which modules you completed.</p>
+        <p class="description">Enter your PIC to see the SCECHs you’re eligible for in this program.</p>
 
         <form id="lookup-form" class="pic-form" method="post" novalidate>
           <label for="pic">PIC number</label>
@@ -362,7 +362,7 @@
             showFeedback('Your results are ready below.', '');
           }
         } else if (response?.status === 'noMatch') {
-          showFeedback("We couldn't find a module record for that PIC. Check the number or contact Sean Dougherty for help.", 'error');
+          showFeedback("We couldn't match a module completion record for that PIC. This might mean either you did not complete any modules through this SCECH program or the PIC on file is missing or incorrect.", 'error');
         } else {
           showFeedback('The lookup is temporarily unavailable. Try again or contact Sean Dougherty for help.', 'error');
         }
